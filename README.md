@@ -109,6 +109,19 @@ flowchart LR
 - **Hosting:** Vercel (static Flutter web builds)
 - **Tests:** Flutter widget/unit tests, SQL scenario tests against a local Postgres (`supabase/test`)
 
+## Team
+
+<table>
+  <tr>
+    <td align="center" width="160">
+      <a href="https://github.com/sinanenes443-pixel"><img src="https://github.com/sinanenes443-pixel.png?size=120" width="80" alt="sinanenes443-pixel"><br><b>@sinanenes443-pixel</b></a><br>Developer
+    </td>
+    <td align="center" width="160">
+      <a href="https://github.com/birkantzgll0"><img src="https://github.com/birkantzgll0.png?size=120" width="80" alt="Birkan Tazegül"><br><b>Birkan Tazegül</b></a><br>Contributor
+    </td>
+  </tr>
+</table>
+
 ## Source code
 
 The source code is kept in a **private repository** to protect the product. I am happy to walk through the code, architecture or a live demo — reach me via my [GitHub profile](https://github.com/sinanenes443-pixel).
@@ -132,6 +145,8 @@ The source code is kept in a **private repository** to protect the product. I am
 Canlı site bir **portfolyo demosudur**: her sayfada demo şeridi var, yeni işletme kaydı kapalı, işletmeler ve randevular gerçek değil.
 
 Kaynak kod gizli bir repoda tutuluyor; bu repo yalnızca tanıtım amaçlıdır.
+
+**Ekip:** [@sinanenes443-pixel](https://github.com/sinanenes443-pixel) (geliştirici) · [Birkan Tazegül](https://github.com/birkantzgll0) (katkıda bulunan)
 
 Canlı demo: [saatinde-six.vercel.app](https://saatinde-six.vercel.app)
 
